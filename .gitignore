@@ -1,0 +1,20 @@
+# Byggfiler
+[Bb]in/
+[Oo]bj/
+
+# Lokala Visual Studio-inställningar
+.vs/
+*.user
+*.suo
+
+# Lokala databasfiler
+*.mdf
+*.ldf
+
+# Genererade loggar
+bad_data.log
+
+# Privat konfiguration
+appsettings.Production.json
+appsettings.Local.json
+.env
